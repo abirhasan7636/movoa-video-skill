@@ -1,6 +1,6 @@
 ---
 name: movoa-video
-description: Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Use this skill to generate text-to-video or photo-to-video clips with native audio via the Movoa Remote MCP server.
+description: "Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Use this skill to generate text-to-video or photo-to-video clips with native audio via the Movoa Remote MCP server."
 ---
 
 # Movoa Video Skill
